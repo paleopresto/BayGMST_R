@@ -131,63 +131,63 @@ fit <- fit_baygmst(
 #> Chain 2 Iteration:  100 / 1300 [  7%]  (Warmup) 
 #> Chain 1 Iteration:  300 / 1300 [ 23%]  (Warmup) 
 #> Chain 1 Iteration:  301 / 1300 [ 23%]  (Sampling) 
-#> Chain 2 Iteration:  200 / 1300 [ 15%]  (Warmup) 
 #> Chain 1 Iteration:  400 / 1300 [ 30%]  (Sampling) 
+#> Chain 1 Iteration:  500 / 1300 [ 38%]  (Sampling) 
+#> Chain 1 Iteration:  600 / 1300 [ 46%]  (Sampling) 
+#> Chain 1 Iteration:  700 / 1300 [ 53%]  (Sampling) 
+#> Chain 2 Iteration:  200 / 1300 [ 15%]  (Warmup) 
 #> Chain 2 Iteration:  300 / 1300 [ 23%]  (Warmup) 
 #> Chain 2 Iteration:  301 / 1300 [ 23%]  (Sampling) 
-#> Chain 1 Iteration:  500 / 1300 [ 38%]  (Sampling) 
-#> Chain 2 Iteration:  400 / 1300 [ 30%]  (Sampling) 
-#> Chain 1 Iteration:  600 / 1300 [ 46%]  (Sampling) 
-#> Chain 2 Iteration:  500 / 1300 [ 38%]  (Sampling) 
-#> Chain 1 Iteration:  700 / 1300 [ 53%]  (Sampling) 
-#> Chain 2 Iteration:  600 / 1300 [ 46%]  (Sampling) 
 #> Chain 1 Iteration:  800 / 1300 [ 61%]  (Sampling) 
-#> Chain 2 Iteration:  700 / 1300 [ 53%]  (Sampling) 
+#> Chain 2 Iteration:  400 / 1300 [ 30%]  (Sampling) 
 #> Chain 1 Iteration:  900 / 1300 [ 69%]  (Sampling) 
-#> Chain 2 Iteration:  800 / 1300 [ 61%]  (Sampling) 
+#> Chain 2 Iteration:  500 / 1300 [ 38%]  (Sampling) 
 #> Chain 1 Iteration: 1000 / 1300 [ 76%]  (Sampling) 
+#> Chain 2 Iteration:  600 / 1300 [ 46%]  (Sampling) 
+#> Chain 1 Iteration: 1100 / 1300 [ 84%]  (Sampling) 
+#> Chain 2 Iteration:  700 / 1300 [ 53%]  (Sampling) 
+#> Chain 1 Iteration: 1200 / 1300 [ 92%]  (Sampling) 
+#> Chain 1 Iteration: 1300 / 1300 [100%]  (Sampling) 
+#> Chain 2 Iteration:  800 / 1300 [ 61%]  (Sampling) 
+#> Chain 1 finished in 3.0 seconds.
 #> Chain 2 Iteration:  900 / 1300 [ 69%]  (Sampling) 
 #> Chain 2 Iteration: 1000 / 1300 [ 76%]  (Sampling) 
-#> Chain 1 Iteration: 1100 / 1300 [ 84%]  (Sampling) 
 #> Chain 2 Iteration: 1100 / 1300 [ 84%]  (Sampling) 
-#> Chain 1 Iteration: 1200 / 1300 [ 92%]  (Sampling) 
 #> Chain 2 Iteration: 1200 / 1300 [ 92%]  (Sampling) 
-#> Chain 1 Iteration: 1300 / 1300 [100%]  (Sampling) 
-#> Chain 1 finished in 3.1 seconds.
 #> Chain 2 Iteration: 1300 / 1300 [100%]  (Sampling) 
-#> Chain 2 finished in 3.2 seconds.
+#> Chain 2 finished in 4.0 seconds.
 #> 
 #> Both chains finished successfully.
-#> Mean chain execution time: 3.2 seconds.
-#> Total execution time: 3.3 seconds.
+#> Mean chain execution time: 3.5 seconds.
+#> Total execution time: 4.2 seconds.
 summary(fit)
 #> Posterior parameter summary:
-#>    variable         mean       median          sd         mad          q5
-#> 1    alpha0 -0.064978292 -0.065214638 0.012915688 0.012899364 -0.08602878
-#> 2    alpha1  0.259111826  0.258481525 0.038213254 0.036962026  0.19831660
-#> 3     phi_R  0.419342875  0.419503655 0.056177355 0.057155868  0.32812284
-#> 4     phi_T  0.561695402  0.558210965 0.067999186 0.067827771  0.45190858
-#> 5     beta0 -0.202086582 -0.202784595 0.034256605 0.032827907 -0.25893159
-#> 6     betaG  0.271441887  0.271458805 0.051027470 0.048250164  0.18926841
-#> 7     betaS -0.006685912 -0.007567056 0.048998206 0.050398086 -0.08421684
-#> 8     betaV  0.061391132  0.060962291 0.017047560 0.017206334  0.03464323
-#> 9   sigma_y  0.104069477  0.103835420 0.006286384 0.006094230  0.09445989
-#> 10  sigma_z  0.112817717  0.112776175 0.004579003 0.004854559  0.10548672
-#>            q95      rhat  ess_bulk  ess_tail
-#> 1  -0.04285945 0.9999767 2398.6719 1226.1869
-#> 2   0.32346536 1.0000197 1311.6228 1396.6098
-#> 3   0.50922831 1.0013690 1590.0606 1656.5109
-#> 4   0.67542992 1.0033906  567.1140  841.0553
-#> 5  -0.14471598 1.0014045  652.0615  985.9545
-#> 6   0.35689797 1.0009972  953.3737 1335.2406
-#> 7   0.07443658 0.9997710  924.0669 1482.7294
-#> 8   0.08920210 1.0026316 1110.9531 1443.6760
-#> 9   0.11514608 1.0024641  827.5646 1070.3691
-#> 10  0.12062778 1.0011673 2300.4944 1569.3583
+#>    variable         mean      median          sd         mad          q5
+#> 1    alpha0 -0.065149486 -0.06517410 0.012496660 0.012219608 -0.08644360
+#> 2    alpha1  0.261011839  0.26006956 0.039852060 0.038139329  0.19702293
+#> 3     phi_R  0.418367119  0.41824510 0.056566365 0.054943918  0.32531525
+#> 4     phi_T  0.557960107  0.55734843 0.068729393 0.068637931  0.44430244
+#> 5     beta0 -0.203156131 -0.20317759 0.034560920 0.034016975 -0.26068396
+#> 6     betaG  0.274193901  0.27306927 0.052205931 0.051882305  0.19128434
+#> 7     betaS -0.009321984 -0.01008110 0.050540116 0.050694312 -0.09281220
+#> 8     betaV  0.061063229  0.06072793 0.017692231 0.017942650  0.03294147
+#> 9   sigma_y  0.103895213  0.10365296 0.006285748 0.006206339  0.09442432
+#> 10  sigma_z  0.112725537  0.11269422 0.004889641 0.004924241  0.10501581
+#>            q95     rhat  ess_bulk ess_tail
+#> 1  -0.04487619 1.000526 2889.6103 1564.771
+#> 2   0.32989747 1.001107 1562.0170 1662.761
+#> 3   0.51365486 1.000569 1785.7548 1453.436
+#> 4   0.67185346 1.000328  694.7417 1233.179
+#> 5  -0.14635882 1.001566  792.3586 1374.091
+#> 6   0.36126101 1.001403 1202.2193 1433.656
+#> 7   0.07835916 1.002751 1110.3497 1316.727
+#> 8   0.09033067 1.000375 1237.7088 1264.012
+#> 9   0.11468312 1.002305  971.1810 1086.921
+#> 10  0.12098473 1.000806 3138.3030 1549.097
 #> 
 #> Instrumental-period fit performance:
-#>       RMSE       MAE         Bias Correlation        R2 R2_detrended
-#>  0.1313802 0.1069357 0.0003705974   0.8459932 0.7157045    0.3221166
+#>       RMSE       MAE        Bias Correlation        R2 R2_detrended
+#>  0.1307666 0.1067697 0.001158369   0.8467276 0.7169477    0.3246758
 ```
 
 ## 5. Visualize the reconstruction
@@ -250,137 +250,137 @@ cv <- cv_baygmst(
 #> Chain 1 Iteration:    1 / 1300 [  0%]  (Warmup) 
 #> Chain 2 Iteration:    1 / 1300 [  0%]  (Warmup)
 #> Chain 2 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-#> Chain 2 Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in '/tmp/RtmpJwf9zr/model-1d421a71b3f.stan', line 75, column 2 to column 40)
+#> Chain 2 Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in '/tmp/RtmpgpTqDE/model-1c3f7e58bc61.stan', line 75, column 2 to column 40)
 #> Chain 2 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 #> Chain 2 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 #> Chain 2
-#> Chain 2 Iteration:  100 / 1300 [  7%]  (Warmup) 
 #> Chain 1 Iteration:  100 / 1300 [  7%]  (Warmup) 
+#> Chain 2 Iteration:  100 / 1300 [  7%]  (Warmup) 
 #> Chain 2 Iteration:  200 / 1300 [ 15%]  (Warmup) 
+#> Chain 1 Iteration:  200 / 1300 [ 15%]  (Warmup) 
 #> Chain 2 Iteration:  300 / 1300 [ 23%]  (Warmup) 
 #> Chain 2 Iteration:  301 / 1300 [ 23%]  (Sampling) 
-#> Chain 1 Iteration:  200 / 1300 [ 15%]  (Warmup) 
-#> Chain 2 Iteration:  400 / 1300 [ 30%]  (Sampling) 
 #> Chain 1 Iteration:  300 / 1300 [ 23%]  (Warmup) 
 #> Chain 1 Iteration:  301 / 1300 [ 23%]  (Sampling) 
-#> Chain 2 Iteration:  500 / 1300 [ 38%]  (Sampling) 
-#> Chain 2 Iteration:  600 / 1300 [ 46%]  (Sampling) 
+#> Chain 2 Iteration:  400 / 1300 [ 30%]  (Sampling) 
 #> Chain 1 Iteration:  400 / 1300 [ 30%]  (Sampling) 
-#> Chain 2 Iteration:  700 / 1300 [ 53%]  (Sampling) 
-#> Chain 2 Iteration:  800 / 1300 [ 61%]  (Sampling) 
+#> Chain 2 Iteration:  500 / 1300 [ 38%]  (Sampling) 
 #> Chain 1 Iteration:  500 / 1300 [ 38%]  (Sampling) 
-#> Chain 2 Iteration:  900 / 1300 [ 69%]  (Sampling) 
-#> Chain 2 Iteration: 1000 / 1300 [ 76%]  (Sampling) 
+#> Chain 2 Iteration:  600 / 1300 [ 46%]  (Sampling) 
 #> Chain 1 Iteration:  600 / 1300 [ 46%]  (Sampling) 
-#> Chain 2 Iteration: 1100 / 1300 [ 84%]  (Sampling) 
-#> Chain 2 Iteration: 1200 / 1300 [ 92%]  (Sampling) 
+#> Chain 2 Iteration:  700 / 1300 [ 53%]  (Sampling) 
 #> Chain 1 Iteration:  700 / 1300 [ 53%]  (Sampling) 
+#> Chain 2 Iteration:  800 / 1300 [ 61%]  (Sampling) 
+#> Chain 1 Iteration:  800 / 1300 [ 61%]  (Sampling) 
+#> Chain 2 Iteration:  900 / 1300 [ 69%]  (Sampling) 
+#> Chain 1 Iteration:  900 / 1300 [ 69%]  (Sampling) 
+#> Chain 2 Iteration: 1000 / 1300 [ 76%]  (Sampling) 
+#> Chain 1 Iteration: 1000 / 1300 [ 76%]  (Sampling) 
+#> Chain 2 Iteration: 1100 / 1300 [ 84%]  (Sampling) 
+#> Chain 1 Iteration: 1100 / 1300 [ 84%]  (Sampling) 
+#> Chain 2 Iteration: 1200 / 1300 [ 92%]  (Sampling) 
+#> Chain 1 Iteration: 1200 / 1300 [ 92%]  (Sampling) 
 #> Chain 2 Iteration: 1300 / 1300 [100%]  (Sampling) 
-#> Chain 2 finished in 2.9 seconds.
-#> Chain 1 Iteration:  800 / 1300 [ 61%]  (Sampling) 
-#> Chain 1 Iteration:  900 / 1300 [ 69%]  (Sampling) 
-#> Chain 1 Iteration: 1000 / 1300 [ 76%]  (Sampling) 
-#> Chain 1 Iteration: 1100 / 1300 [ 84%]  (Sampling) 
-#> Chain 1 Iteration: 1200 / 1300 [ 92%]  (Sampling) 
-#> Chain 1 Iteration: 1300 / 1300 [100%]  (Sampling) 
-#> Chain 1 finished in 4.6 seconds.
-#> 
-#> Both chains finished successfully.
-#> Mean chain execution time: 3.8 seconds.
-#> Total execution time: 4.7 seconds.
-#> 
-#> Running MCMC with 2 parallel chains...
-#> 
-#> Chain 1 Iteration:    1 / 1300 [  0%]  (Warmup) 
-#> Chain 2 Iteration:    1 / 1300 [  0%]  (Warmup)
-#> Chain 2 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-#> Chain 2 Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in '/tmp/RtmpJwf9zr/model-1d421a71b3f.stan', line 75, column 2 to column 40)
-#> Chain 2 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
-#> Chain 2 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
-#> Chain 2
-#> Chain 2 Iteration:  100 / 1300 [  7%]  (Warmup) 
-#> Chain 2 Iteration:  200 / 1300 [ 15%]  (Warmup) 
-#> Chain 1 Iteration:  100 / 1300 [  7%]  (Warmup) 
-#> Chain 2 Iteration:  300 / 1300 [ 23%]  (Warmup) 
-#> Chain 2 Iteration:  301 / 1300 [ 23%]  (Sampling) 
-#> Chain 2 Iteration:  400 / 1300 [ 30%]  (Sampling) 
-#> Chain 2 Iteration:  500 / 1300 [ 38%]  (Sampling) 
-#> Chain 2 Iteration:  600 / 1300 [ 46%]  (Sampling) 
-#> Chain 2 Iteration:  700 / 1300 [ 53%]  (Sampling) 
-#> Chain 2 Iteration:  800 / 1300 [ 61%]  (Sampling) 
-#> Chain 2 Iteration:  900 / 1300 [ 69%]  (Sampling) 
-#> Chain 1 Iteration:  200 / 1300 [ 15%]  (Warmup) 
-#> Chain 2 Iteration: 1000 / 1300 [ 76%]  (Sampling) 
-#> Chain 2 Iteration: 1100 / 1300 [ 84%]  (Sampling) 
-#> Chain 2 Iteration: 1200 / 1300 [ 92%]  (Sampling) 
-#> Chain 2 Iteration: 1300 / 1300 [100%]  (Sampling) 
-#> Chain 2 finished in 2.2 seconds.
-#> Chain 1 Iteration:  300 / 1300 [ 23%]  (Warmup) 
-#> Chain 1 Iteration:  301 / 1300 [ 23%]  (Sampling) 
-#> Chain 1 Iteration:  400 / 1300 [ 30%]  (Sampling) 
-#> Chain 1 Iteration:  500 / 1300 [ 38%]  (Sampling) 
-#> Chain 1 Iteration:  600 / 1300 [ 46%]  (Sampling) 
-#> Chain 1 Iteration:  700 / 1300 [ 53%]  (Sampling) 
-#> Chain 1 Iteration:  800 / 1300 [ 61%]  (Sampling) 
-#> Chain 1 Iteration:  900 / 1300 [ 69%]  (Sampling) 
-#> Chain 1 Iteration: 1000 / 1300 [ 76%]  (Sampling) 
-#> Chain 1 Iteration: 1100 / 1300 [ 84%]  (Sampling) 
-#> Chain 1 Iteration: 1200 / 1300 [ 92%]  (Sampling) 
-#> Chain 1 Iteration: 1300 / 1300 [100%]  (Sampling) 
-#> Chain 1 finished in 3.9 seconds.
-#> 
-#> Both chains finished successfully.
-#> Mean chain execution time: 3.0 seconds.
-#> Total execution time: 3.9 seconds.
-#> 
-#> Running MCMC with 2 parallel chains...
-#> 
-#> Chain 1 Iteration:    1 / 1300 [  0%]  (Warmup) 
-#> Chain 2 Iteration:    1 / 1300 [  0%]  (Warmup)
-#> Chain 2 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-#> Chain 2 Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in '/tmp/RtmpJwf9zr/model-1d421a71b3f.stan', line 75, column 2 to column 40)
-#> Chain 2 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
-#> Chain 2 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
-#> Chain 2
-#> Chain 1 Iteration:  100 / 1300 [  7%]  (Warmup) 
-#> Chain 2 Iteration:  100 / 1300 [  7%]  (Warmup) 
-#> Chain 1 Iteration:  200 / 1300 [ 15%]  (Warmup) 
-#> Chain 2 Iteration:  200 / 1300 [ 15%]  (Warmup) 
-#> Chain 1 Iteration:  300 / 1300 [ 23%]  (Warmup) 
-#> Chain 1 Iteration:  301 / 1300 [ 23%]  (Sampling) 
-#> Chain 2 Iteration:  300 / 1300 [ 23%]  (Warmup) 
-#> Chain 2 Iteration:  301 / 1300 [ 23%]  (Sampling) 
-#> Chain 1 Iteration:  400 / 1300 [ 30%]  (Sampling) 
-#> Chain 2 Iteration:  400 / 1300 [ 30%]  (Sampling) 
-#> Chain 1 Iteration:  500 / 1300 [ 38%]  (Sampling) 
-#> Chain 2 Iteration:  500 / 1300 [ 38%]  (Sampling) 
-#> Chain 1 Iteration:  600 / 1300 [ 46%]  (Sampling) 
-#> Chain 2 Iteration:  600 / 1300 [ 46%]  (Sampling) 
-#> Chain 1 Iteration:  700 / 1300 [ 53%]  (Sampling) 
-#> Chain 2 Iteration:  700 / 1300 [ 53%]  (Sampling) 
-#> Chain 1 Iteration:  800 / 1300 [ 61%]  (Sampling) 
-#> Chain 2 Iteration:  800 / 1300 [ 61%]  (Sampling) 
-#> Chain 1 Iteration:  900 / 1300 [ 69%]  (Sampling) 
-#> Chain 2 Iteration:  900 / 1300 [ 69%]  (Sampling) 
-#> Chain 1 Iteration: 1000 / 1300 [ 76%]  (Sampling) 
-#> Chain 2 Iteration: 1000 / 1300 [ 76%]  (Sampling) 
-#> Chain 1 Iteration: 1100 / 1300 [ 84%]  (Sampling) 
-#> Chain 2 Iteration: 1100 / 1300 [ 84%]  (Sampling) 
-#> Chain 1 Iteration: 1200 / 1300 [ 92%]  (Sampling) 
-#> Chain 2 Iteration: 1200 / 1300 [ 92%]  (Sampling) 
+#> Chain 2 finished in 4.3 seconds.
 #> Chain 1 Iteration: 1300 / 1300 [100%]  (Sampling) 
 #> Chain 1 finished in 4.4 seconds.
-#> Chain 2 Iteration: 1300 / 1300 [100%]  (Sampling) 
-#> Chain 2 finished in 4.4 seconds.
 #> 
 #> Both chains finished successfully.
 #> Mean chain execution time: 4.4 seconds.
 #> Total execution time: 4.5 seconds.
+#> 
+#> Running MCMC with 2 parallel chains...
+#> 
+#> Chain 1 Iteration:    1 / 1300 [  0%]  (Warmup) 
+#> Chain 2 Iteration:    1 / 1300 [  0%]  (Warmup)
+#> Chain 2 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
+#> Chain 2 Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in '/tmp/RtmpgpTqDE/model-1c3f7e58bc61.stan', line 75, column 2 to column 40)
+#> Chain 2 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
+#> Chain 2 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
+#> Chain 2
+#> Chain 2 Iteration:  100 / 1300 [  7%]  (Warmup) 
+#> Chain 2 Iteration:  200 / 1300 [ 15%]  (Warmup) 
+#> Chain 1 Iteration:  100 / 1300 [  7%]  (Warmup) 
+#> Chain 2 Iteration:  300 / 1300 [ 23%]  (Warmup) 
+#> Chain 2 Iteration:  301 / 1300 [ 23%]  (Sampling) 
+#> Chain 2 Iteration:  400 / 1300 [ 30%]  (Sampling) 
+#> Chain 2 Iteration:  500 / 1300 [ 38%]  (Sampling) 
+#> Chain 2 Iteration:  600 / 1300 [ 46%]  (Sampling) 
+#> Chain 2 Iteration:  700 / 1300 [ 53%]  (Sampling) 
+#> Chain 1 Iteration:  200 / 1300 [ 15%]  (Warmup) 
+#> Chain 2 Iteration:  800 / 1300 [ 61%]  (Sampling) 
+#> Chain 2 Iteration:  900 / 1300 [ 69%]  (Sampling) 
+#> Chain 2 Iteration: 1000 / 1300 [ 76%]  (Sampling) 
+#> Chain 1 Iteration:  300 / 1300 [ 23%]  (Warmup) 
+#> Chain 1 Iteration:  301 / 1300 [ 23%]  (Sampling) 
+#> Chain 2 Iteration: 1100 / 1300 [ 84%]  (Sampling) 
+#> Chain 1 Iteration:  400 / 1300 [ 30%]  (Sampling) 
+#> Chain 2 Iteration: 1200 / 1300 [ 92%]  (Sampling) 
+#> Chain 1 Iteration:  500 / 1300 [ 38%]  (Sampling) 
+#> Chain 2 Iteration: 1300 / 1300 [100%]  (Sampling) 
+#> Chain 2 finished in 2.1 seconds.
+#> Chain 1 Iteration:  600 / 1300 [ 46%]  (Sampling) 
+#> Chain 1 Iteration:  700 / 1300 [ 53%]  (Sampling) 
+#> Chain 1 Iteration:  800 / 1300 [ 61%]  (Sampling) 
+#> Chain 1 Iteration:  900 / 1300 [ 69%]  (Sampling) 
+#> Chain 1 Iteration: 1000 / 1300 [ 76%]  (Sampling) 
+#> Chain 1 Iteration: 1100 / 1300 [ 84%]  (Sampling) 
+#> Chain 1 Iteration: 1200 / 1300 [ 92%]  (Sampling) 
+#> Chain 1 Iteration: 1300 / 1300 [100%]  (Sampling) 
+#> Chain 1 finished in 3.1 seconds.
+#> 
+#> Both chains finished successfully.
+#> Mean chain execution time: 2.6 seconds.
+#> Total execution time: 3.2 seconds.
+#> 
+#> Running MCMC with 2 parallel chains...
+#> 
+#> Chain 1 Iteration:    1 / 1300 [  0%]  (Warmup) 
+#> Chain 2 Iteration:    1 / 1300 [  0%]  (Warmup)
+#> Chain 2 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
+#> Chain 2 Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in '/tmp/RtmpgpTqDE/model-1c3f7e58bc61.stan', line 75, column 2 to column 40)
+#> Chain 2 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
+#> Chain 2 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
+#> Chain 2
+#> Chain 1 Iteration:  100 / 1300 [  7%]  (Warmup) 
+#> Chain 2 Iteration:  100 / 1300 [  7%]  (Warmup) 
+#> Chain 1 Iteration:  200 / 1300 [ 15%]  (Warmup) 
+#> Chain 2 Iteration:  200 / 1300 [ 15%]  (Warmup) 
+#> Chain 1 Iteration:  300 / 1300 [ 23%]  (Warmup) 
+#> Chain 1 Iteration:  301 / 1300 [ 23%]  (Sampling) 
+#> Chain 2 Iteration:  300 / 1300 [ 23%]  (Warmup) 
+#> Chain 2 Iteration:  301 / 1300 [ 23%]  (Sampling) 
+#> Chain 1 Iteration:  400 / 1300 [ 30%]  (Sampling) 
+#> Chain 2 Iteration:  400 / 1300 [ 30%]  (Sampling) 
+#> Chain 1 Iteration:  500 / 1300 [ 38%]  (Sampling) 
+#> Chain 2 Iteration:  500 / 1300 [ 38%]  (Sampling) 
+#> Chain 1 Iteration:  600 / 1300 [ 46%]  (Sampling) 
+#> Chain 2 Iteration:  600 / 1300 [ 46%]  (Sampling) 
+#> Chain 1 Iteration:  700 / 1300 [ 53%]  (Sampling) 
+#> Chain 2 Iteration:  700 / 1300 [ 53%]  (Sampling) 
+#> Chain 2 Iteration:  800 / 1300 [ 61%]  (Sampling) 
+#> Chain 1 Iteration:  800 / 1300 [ 61%]  (Sampling) 
+#> Chain 2 Iteration:  900 / 1300 [ 69%]  (Sampling) 
+#> Chain 1 Iteration:  900 / 1300 [ 69%]  (Sampling) 
+#> Chain 2 Iteration: 1000 / 1300 [ 76%]  (Sampling) 
+#> Chain 1 Iteration: 1000 / 1300 [ 76%]  (Sampling) 
+#> Chain 2 Iteration: 1100 / 1300 [ 84%]  (Sampling) 
+#> Chain 1 Iteration: 1100 / 1300 [ 84%]  (Sampling) 
+#> Chain 2 Iteration: 1200 / 1300 [ 92%]  (Sampling) 
+#> Chain 1 Iteration: 1200 / 1300 [ 92%]  (Sampling) 
+#> Chain 2 Iteration: 1300 / 1300 [100%]  (Sampling) 
+#> Chain 2 finished in 4.1 seconds.
+#> Chain 1 Iteration: 1300 / 1300 [100%]  (Sampling) 
+#> Chain 1 finished in 4.3 seconds.
+#> 
+#> Both chains finished successfully.
+#> Mean chain execution time: 4.2 seconds.
+#> Total execution time: 4.4 seconds.
 cv
 #> <baygmst_cv>
 #>   Folds:  3
-#>   R2 (posterior mean, per fold): -3.77, 0.26, -0.50
-#>   Median R2: -0.50
+#>   R2 (posterior mean, per fold): -3.81, 0.26, -0.30
+#>   Median R2: -0.30
 plot_cv(cv)
 ```
 

@@ -164,7 +164,7 @@ if (instantiate::stan_cmdstan_exists()) {
 #> Chain 1 Iteration: 1000 / 1200 [ 83%]  (Sampling) 
 #> Chain 1 Iteration: 1100 / 1200 [ 91%]  (Sampling) 
 #> Chain 1 Iteration: 1200 / 1200 [100%]  (Sampling) 
-#> Chain 1 finished in 2.2 seconds.
+#> Chain 1 finished in 2.1 seconds.
 #> Posterior parameter summary:
 #>    variable         mean       median          sd         mad          q5
 #> 1    alpha0 -0.013662596 -0.013184454 0.039141454 0.040973870 -0.07799226

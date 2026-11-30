@@ -1,6 +1,6 @@
 # Changelog
 
-## BayGMST (development version)
+## BayGMST 0.1.1
 
 ### New
 
