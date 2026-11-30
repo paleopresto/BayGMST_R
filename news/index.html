@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">BayGMST</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.0</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.0.9000</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -30,9 +30,23 @@
   <main id="main" class="col-md-9"><div class="page-header">
 
       <h1>Changelog</h1>
-      <small>Source: <a href="https://github.com/paleopresto/BayGMST_R/blob/v0.1.0/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
+      <small>Source: <a href="https://github.com/paleopresto/BayGMST_R/blob/main/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="development version" id="baygmst-development-version">BayGMST (development version)<a class="anchor" aria-label="anchor" href="#baygmst-development-version"></a></h2>
+<div class="section level3">
+<h3 id="new-development-version">New<a class="anchor" aria-label="anchor" href="#new-development-version"></a></h3>
+<ul><li>
+<code><a href="../reference/reconstruction_ensemble.html">reconstruction_ensemble()</a></code> returns posterior ensemble members of the reconstruction (one column per evenly thinned draw, 1000 by default), for analyses that need individual draws rather than the summary bands of <code><a href="../reference/reconstruct.html">reconstruct()</a></code>. Instrumental years hold either the proxy-only estimate (<code>instrumental = "proxy_only"</code>, default) or the observed values (<code>"observed"</code>), giving a continuous GMST ensemble. <code>n_members</code> sets the ensemble size, up to the number of post-warmup draws in the fit (e.g. 10000 members needs <code>chains * iter_sampling &gt;= 10000</code>).</li>
+</ul></div>
+<div class="section level3">
+<h3 id="bug-fixes-development-version">Bug fixes<a class="anchor" aria-label="anchor" href="#bug-fixes-development-version"></a></h3>
+<ul><li>
+<code>y_ins_fitted</code>, the proxy-only estimate of the instrumental years that <code><a href="../reference/reconstruct.html">reconstruct()</a></code> and <code><a href="../reference/plot_reconstruction.html">plot_reconstruction()</a></code> show for the instrumental period, is now drawn by a Kalman filter followed by backward sampling, so each year is estimated from the proxies of the whole instrumental period. 0.1.0 used a forward-only filter (each year conditioned only on earlier years), which made the credible band jump wider at the start of the instrumental period (in the Presto2k reconstruction, from 0.32 degrees C in 1849 to 0.55 by 1855). Fix contributed by Tyler Bagwell. The new block also handles gaps in the instrumental record and records that start in the first year, so the <code>y[NT_mis]</code> indexing shorthand noted under 0.1.0 is gone.</li>
+<li>The <code>sigma_y_ins</code> generated quantity, the fixed variance of the old forward filter, has been removed. Parameter posteriors and the pre-instrumental reconstruction <code>y_mis</code> are unchanged.</li>
+</ul></div>
+</div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="0.1.0" id="baygmst-010">BayGMST 0.1.0<a class="anchor" aria-label="anchor" href="#baygmst-010"></a></h2><p class="text-muted">CRAN release: 2026-11-21</p>
 <p>Initial packaging of the BayGMST model. Previously this repository was a collection of top-level analysis scripts (<code>R_scripts/</code>, <code>utils/</code>) driven by <code>config.yml</code>; this release converts that logic into a documented, installable R package with an explicit function API. The original scripts are preserved under <code>inst/legacy-scripts/</code> for provenance, changed only where CRAN policy requires (they no longer clear the workspace, and they restore <code><a href="https://rdrr.io/r/graphics/par.html" class="external-link">par()</a></code>).</p>
@@ -76,7 +90,7 @@
 <h3 id="modeling-decisions-and-known-limitations-0-1-0">Modeling decisions and known limitations<a class="anchor" aria-label="anchor" href="#modeling-decisions-and-known-limitations-0-1-0"></a></h3>
 <p>The following were reviewed and signed off by the package authors before the first CRAN release:</p>
 <ul><li>
-<strong><code>y[NT_mis]</code>/<code>z[NT_mis]</code> indexing, kept as is.</strong> In <code>src/stan/baygmst.stan</code>, the observed-period fitted-value block uses the count <code>NT_mis</code> as a vector index at <code>t == 1</code>. Because missing (pre-instrumental) years always occupy positions <code>1:NT_mis</code>, this is numerically equivalent to <code>y[idx_mis[NT_mis]]</code>/<code>z[idx_mis[NT_mis]]</code> and is not a live bug. It would be wrong only if missing and observed years were interleaved, and it affects only <code>y_ins_fitted[1]</code>, a posterior-predictive diagnostic, not the parameter posteriors or the reconstruction <code>y_mis</code>.</li>
+<strong><code>y[NT_mis]</code>/<code>z[NT_mis]</code> indexing, kept as is</strong> (superseded in the development version, which rewrites this block). In <code>src/stan/baygmst.stan</code>, the observed-period fitted-value block uses the count <code>NT_mis</code> as a vector index at <code>t == 1</code>. Because missing (pre-instrumental) years always occupy positions <code>1:NT_mis</code>, this is numerically equivalent to <code>y[idx_mis[NT_mis]]</code>/<code>z[idx_mis[NT_mis]]</code> and is not a live bug. It would be wrong only if missing and observed years were interleaved, and it affects only <code>y_ins_fitted[1]</code>, a posterior-predictive diagnostic, not the parameter posteriors or the reconstruction <code>y_mis</code>.</li>
 <li>
 <strong>Instrumental temperature is treated as error-free</strong>, as in the models of Barboza et al. (2014) and Wang (2020). See <code><a href="../articles/baygmst-model.html">vignette("baygmst-model")</a></code>.</li>
 <li>

@@ -164,7 +164,7 @@ if (instantiate::stan_cmdstan_exists()) {
 #> Chain 1 Iteration: 1000 / 1200 [ 83%]  (Sampling) 
 #> Chain 1 Iteration: 1100 / 1200 [ 91%]  (Sampling) 
 #> Chain 1 Iteration: 1200 / 1200 [100%]  (Sampling) 
-#> Chain 1 finished in 2.1 seconds.
+#> Chain 1 finished in 2.2 seconds.
 #> Posterior parameter summary:
 #>    variable         mean       median          sd         mad          q5
 #> 1    alpha0 -0.013662596 -0.013184454 0.039141454 0.040973870 -0.07799226
@@ -190,7 +190,7 @@ if (instantiate::stan_cmdstan_exists()) {
 #> 10 0.112859806 1.010026  365.11416 425.0081
 #> 
 #> Instrumental-period fit performance:
-#>        RMSE        MAE        Bias Correlation        R2 R2_detrended
-#>  0.06241168 0.05122751 -0.01745454    0.720217 0.5187126    0.4871168
+#>        RMSE        MAE          Bias Correlation        R2 R2_detrended
+#>  0.04544906 0.03956031 -0.0003547473     0.85158 0.7251885     0.704897
 # }
 ```

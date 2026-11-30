@@ -124,6 +124,8 @@ Requires a working CmdStan installation.
 
 - [`reconstruct()`](https://paleopresto.github.io/BayGMST_R/reference/reconstruct.md)
   : Extract a tidy reconstruction from a fitted BayGMST model
+- [`reconstruction_ensemble()`](https://paleopresto.github.io/BayGMST_R/reference/reconstruction_ensemble.md)
+  : Extract posterior ensemble members of the reconstruction
 - [`summary(`*`<baygmst_fit>`*`)`](https://paleopresto.github.io/BayGMST_R/reference/summary.baygmst_fit.md)
   : Summarize a fitted BayGMST model
 - [`print(`*`<baygmst_fit>`*`)`](https://paleopresto.github.io/BayGMST_R/reference/print.baygmst_fit.md)

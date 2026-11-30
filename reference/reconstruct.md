@@ -45,8 +45,9 @@ A `data.frame` with one row per year in `fit$years`, and columns:
 - T_mean:
 
   Posterior mean (instrumental years: posterior predictive mean of the
-  fitted value; reconstructed years: posterior mean of the latent
-  temperature).
+  proxy-only fitted value, `y_ins_fitted`, which is estimated from the
+  proxies of the whole instrumental period, not from the instrumental
+  data; reconstructed years: posterior mean of the latent temperature).
 
 - T_lo_inner, T_hi_inner:
 
